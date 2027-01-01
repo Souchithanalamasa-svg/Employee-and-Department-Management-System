@@ -5,25 +5,26 @@ class Employee:
         self.department=department
         self.set_salary(salary)
 
-    def display(self):           # Display employee details
+    # Display employee details
+    def display(self):           
         print("ID:",self.ID)
         print("Name:",self.name)
         print("Department:",self.department)
         print("Salary:",self.__salary)
 
-
-
-    def update_info(self,new_ID,new_name,new_department,new_salary):        # Update employee information
+   # Update employee information
+    def update_info(self,new_ID,new_name,new_department,new_salary):        
         self.ID=new_ID
         self.name=new_name
         self.department=new_department
         self.set_salary(new_salary)
-   
-    def get_salary(self):   #Getter
+
+   #Getter
+    def get_salary(self):   
         return self.__salary
 
-
-    def set_salary(self,new_salary):  #Setter
+   #Setter
+    def set_salary(self,new_salary): 
         if new_salary>=0:
             self.__salary=new_salary
             print("Salary Updated Successfully")
@@ -35,7 +36,7 @@ class Employee:
         print("Annual Salary:",self.get_salary()*12)
 
 
-              # Creating an object
+    # Creating an object
     def display_department(self):  
         print("Department:",self.department)
 
@@ -69,6 +70,7 @@ class Developer(Employee):
         print("Project Name:",self.project_name)
 
 #Object creation
+
 d1=Developer(1001,"Hari","Core IT",12345,"C++","data_access")
 
 
@@ -86,11 +88,7 @@ class Tester(Employee):
     
 t1=Tester(1002,"Shyam","IT",157333,"Application","Software")
 
-
-
-
 #Child class
-
 
 class Manager(Employee):
     def __init__(self,ID,name,department,salary,team_size,project_name):
